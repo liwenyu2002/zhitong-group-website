@@ -27,10 +27,12 @@
     { id: "m-shensc", label: "沈思成", seal: "沈",
       kws: ["Spiking", "在线学习"] },
     { id: "m-maxm",   label: "马晓猛", seal: "马",
-      kws: ["自主科研", "多模态大模型", "Meta Research"] }
+      kws: ["自主科研", "多模态大模型", "Meta Research"] },
+    { id: "m-huangzg", label: "黄铮舸", seal: "黄",
+      kws: ["脑机接口"] }
   ];
   const T = [
-    { id: "d1", rom: "Ⅰ", label: "脑机接口系统",   kws: ["柔性电极", "植入式", "在体记录"] },
+    { id: "d1", rom: "Ⅰ", label: "脑机接口系统",   kws: ["脑机接口", "柔性电极", "植入式", "在体记录"] },
     { id: "d2", rom: "Ⅱ", label: "神经电子界面",   kws: ["界面材料", "变刚度", "干电极"] },
     { id: "d3", rom: "Ⅲ", label: "可穿戴传感",     kws: ["柔性传感", "呼吸监测"] },
     { id: "d4", rom: "Ⅳ", label: "脑电解码与大模型", kws: ["多模态大模型", "语义解码", "BrainSeg", "GNN-Mamba"] },
@@ -52,7 +54,7 @@
 
   /* 英文标签（EN 模式下画布文案切换） */
   const EN_KW = {
-    "EOG": "EOG", "ACED": "ACED", "柔性传感": "Flexible sensing",
+    "脑机接口": "BCI", "EOG": "EOG", "ACED": "ACED", "柔性传感": "Flexible sensing",
     "跨被试适配": "Cross-subject fit", "基础模型": "Foundation models",
     "情绪解码": "Emotion decoding", "GNN-Mamba": "GNN-Mamba",
     "脑卒中诊疗": "Stroke care", "多智能体": "Multi-agent",
@@ -63,7 +65,7 @@
   const EN_MEM = {
     "李文宇": "Wenyu Li", "王君逸": "Junyi Wang", "刘丽华": "Lihua Liu",
     "孙钰晓": "Yuxiao Sun", "刘鼎坤": "Dingkun Liu", "沈思成": "Sicheng Shen",
-    "马晓猛": "Xiaomeng Ma"
+    "马晓猛": "Xiaomeng Ma", "黄铮舸": "Zhengge Huang"
   };
   const enLab = () => (document.documentElement.lang || "zh").slice(0, 2) === "en";
 

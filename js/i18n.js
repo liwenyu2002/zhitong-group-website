@@ -42,6 +42,7 @@
     "王奕诚 <span class=\"mc-role\">博士</span>": "Yicheng Wang <span class=\"mc-role\">PhD</span>",
     "马晓猛 <span class=\"mc-role\">博士</span>": "Xiaomeng Ma <span class=\"mc-role\">PhD</span>",
     "李致远 <span class=\"mc-role\">博士</span>": "Zhiyuan Li <span class=\"mc-role\">PhD</span>",
+    "黄铮舸": "Zhengge Huang",
     "2024 级": "Class of 2024",
     "2025 级": "Class of 2025",
     "2026 级": "Class of 2026",
@@ -63,6 +64,7 @@
     "高校": "University",
     "北京航空航天大学": "Beihang University",
     "哈尔滨工业大学": "Harbin Institute of Technology",
+    "中国科学院大学": "University of Chinese Academy of Sciences",
     "中国科学院自动化研究所": "Institute of Automation, CAS",
     "华东师范大学": "East China Normal University",
     "东南大学": "Southeast University",
@@ -84,6 +86,7 @@
     "Ⅰ/Ⅱ/Ⅲ · 全链条脑机接口 · 信号放大器与神经界面":
       "Ⅰ/Ⅱ/Ⅲ · Full-stack BCI · signal amplifiers and neural interfaces",
     "全链条脑机接口 · 信号放大器与神经界面": "Full-stack BCI · signal amplifiers and neural interfaces",
+    "脑机接口": "Brain–computer interfaces",
     "眼电交互与可穿戴神经接口": "EOG interaction & wearable neural interfaces",
     "EEG 基础模型与跨被试适配": "EEG foundation models & cross-subject adaptation",
     "情绪脑机接口 · GNN-Mamba": "Emotion BCI · GNN-Mamba",
