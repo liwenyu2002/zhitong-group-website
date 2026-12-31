@@ -42,7 +42,7 @@
     "王奕诚 <span class=\"mc-role\">博士</span>": "Yicheng Wang <span class=\"mc-role\">PhD</span>",
     "马晓猛 <span class=\"mc-role\">博士</span>": "Xiaomeng Ma <span class=\"mc-role\">PhD</span>",
     "李致远 <span class=\"mc-role\">博士</span>": "Zhiyuan Li <span class=\"mc-role\">PhD</span>",
-    "黄铮舸": "Zhengge Huang",
+    "黄铮舸 <span class=\"mc-role\">博士</span>": "Zhengge Huang <span class=\"mc-role\">PhD</span>",
     "2024 级": "Class of 2024",
     "2025 级": "Class of 2025",
     "2026 级": "Class of 2026",
